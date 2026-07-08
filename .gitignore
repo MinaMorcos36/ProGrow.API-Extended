@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.db
+
+appsettings.json
+appsettings.Development.json
+appsettings.example.json
+/ProGrow.API/wwwroot
